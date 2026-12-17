@@ -1,0 +1,19 @@
+{
+  "name": "uruvar-mandi-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blinkit-style, theme-driven categorized home for Uruvar Mandi (React + Tailwind).",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild entry.jsx --bundle --outfile=bundle.js --loader:.jsx=jsx --jsx=automatic --format=iife && tailwindcss -c tailwind.config.js -i input.css -o out.css --minify",
+    "preview": "npm run build && echo \"Open index.html in a browser\""
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "tailwindcss": "^3.4.17"
+  }
+}
